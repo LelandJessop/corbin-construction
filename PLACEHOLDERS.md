@@ -115,10 +115,10 @@ All images are local SVG illustrations in `assets/img/` — nothing is hotlinked
 | `projects/log-home-exterior-clouds.jpg` | **Real photo.** Home hero (anchored bottom-left so the photo's corner label stays visible), home + Projects galleries |
 | `banner-framing.svg` | Home parallax statement band |
 | `stats-bg.svg` | Home dark stats section background |
-| `service-residential-framing.svg` | Home "What We Do" card, Services |
-| `service-commercial-framing.svg` | Home "What We Do" card, Services |
-| `service-finish-carpentry.svg` | Home "What We Do" card, Services |
-| `service-remodels.svg` | Home "What We Do" card, Services |
+| `service-residential-framing.svg` | No longer used on any page (kept in the folder) |
+| `service-commercial-framing.svg` | No longer used on any page (kept in the folder) |
+| `service-finish-carpentry.svg` | No longer used on any page (kept in the folder) |
+| `service-remodels.svg` | No longer used on any page (kept in the folder) |
 | `project-roof-trusses.svg` | No longer used on any page (kept in the folder) |
 | `project-wall-sheathing.svg` | No longer used on any page (kept in the folder) |
 | `project-built-ins.svg` | No longer used on any page (kept in the folder) |
@@ -147,6 +147,19 @@ slider and the Projects page grid. Row 1 = the two exteriors side by side, row 2
 two interiors side by side. Photos keep their natural proportions (no cropping).
 On mobile (≤760px) the photos stack in one column, exteriors first.
 
+### Real service photos (added Dec 10, 2026)
+Free-to-use real photos from Pexels (Pexels License), saved in `assets/img/services/`
+(resized to 1200px on the long edge, JPEG quality 80).
+
+| File | Card | Pexels photo page | Photographer |
+|---|---|---|---|
+| `services/residential-framing.jpg` | Residential Framing | https://www.pexels.com/photo/new-home-construction-under-clear-sky-40496807/ | D Goug |
+| `services/commercial-framing.jpg` | Commercial Framing | https://www.pexels.com/photo/wooden-house-framing-in-elk-grove-construction-site-32992819/ | D Goug |
+| `services/finished-concrete-staircase.jpg` | Finish Carpentry (no "Finished Concrete" card exists) | https://www.pexels.com/photo/modern-concrete-staircase-in-minimalist-setting-34378647/ | Kosart Studio |
+| `services/remodels-additions.jpg` | Remodels & Additions | https://www.pexels.com/photo/interior-of-a-building-during-renovations-4756490/ | Monica Silvestre |
+
+Used on the home "What We Do" cards and the matching sections on `services.html`.
+
 ## 4. Bid request form (contact.html)
 - Default mode is **mailto**: submitting opens the visitor's email app with the
   request filled in, addressed to the `email` in `site-config.js`.
@@ -155,6 +168,6 @@ On mobile (≤760px) the photos stack in one column, exteriors first.
   set `data-form-mode="service"` and `action="https://formspree.io/f/YOUR_FORM_ID"`.
 
 ## 5. After publishing changes
-CSS/JS links use cache-busting query strings (`style.css?v=3`, `main.js?v=3`,
-`site-config.js?v=3`). Bump the number (e.g. `?v=4`) after visual changes so
+CSS/JS links use cache-busting query strings (`style.css?v=4`, `main.js?v=4`,
+`site-config.js?v=4`). Bump the number (e.g. `?v=5`) after visual changes so
 returning visitors don't see stale styles.
