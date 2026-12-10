@@ -112,7 +112,7 @@ All images are local SVG illustrations in `assets/img/` — nothing is hotlinked
 
 | File | Used on |
 |---|---|
-| `projects/log-home-exterior-clouds.jpg` | **Real photo.** Home hero (anchored bottom-left so the photo's corner label stays visible), home + Projects galleries |
+| `projects/log-home-exterior-clouds.jpg` | **Real photo.** Home hero (`object-position: center 30%` to show the full roofline), home + Projects galleries |
 | `banner-framing.svg` | Home parallax statement band |
 | `stats-bg.svg` | Home dark stats section background |
 | `service-residential-framing.svg` | No longer used on any page (kept in the folder) |
@@ -132,19 +132,20 @@ photos (update the `src` extension in the HTML), or change the `src` paths.
 
 ### Real project photos (added Dec 10, 2026)
 Owner-supplied photos of one custom log home build, saved in `assets/img/projects/`
-(resized to 1600px on the long edge, JPEG quality 80, otherwise unedited; the
-"AI generated content" labels in the bottom-left of the two exteriors are left visible).
+(resized to 1600px on the long edge, JPEG quality 80, otherwise unedited).
+**Update Dec 10, 2026:** the two exteriors were replaced with clean versions from the owner —
+the "AI generated content" labels are gone, so the hero no longer needs bottom-left anchoring.
 
 | File | Photo | Used on |
 |---|---|---|
-| `projects/log-home-exterior-clouds.jpg` | Exterior, landscape, dramatic clouds | Home hero; row 1 of the gallery (home + Projects) |
-| `projects/log-home-exterior-porch.jpg` | Exterior, portrait, wraparound porch | Row 1 of the gallery (home + Projects) |
+| `projects/log-home-exterior-clouds.jpg` | Exterior, landscape (1600x1032), dramatic clouds, clean | Home hero; row 1 of the gallery (home + Projects) |
+| `projects/log-home-exterior-porch.jpg` | Exterior, landscape (1536x1285), porch/gable side, clean | Row 1 of the gallery (home + Projects) |
 | `projects/log-home-vaulted-ceiling.jpg` | Interior, vaulted tongue-and-groove ceiling, log trusses | Row 2 of the gallery (home + Projects); About story image |
 | `projects/log-home-loft-railing.jpg` | Interior, upstairs loft with log railing | Row 2 of the gallery (home + Projects) |
 
 Gallery layout: a static two-row grid (`.loghome-gallery`) replaced the home project
 slider and the Projects page grid. Row 1 = the two exteriors side by side, row 2 = the
-two interiors side by side. Photos keep their natural proportions (no cropping).
+two interiors side by side. Photos keep their natural proportions (no cropping). Row 1 columns are 1550fr / 1195fr, matching the two exteriors' aspect ratios (1.55 and 1.195) so both sit at the same height.
 On mobile (≤760px) the photos stack in one column, exteriors first.
 
 ### Real service photos (added Dec 10, 2026)
@@ -153,10 +154,10 @@ Free-to-use real photos from Pexels (Pexels License), saved in `assets/img/servi
 
 | File | Card | Pexels photo page | Photographer |
 |---|---|---|---|
-| `services/residential-framing.jpg` | Residential Framing | https://www.pexels.com/photo/new-home-construction-under-clear-sky-40496807/ | D Goug |
-| `services/commercial-framing.jpg` | Commercial Framing | https://www.pexels.com/photo/wooden-house-framing-in-elk-grove-construction-site-32992819/ | D Goug |
-| `services/finished-concrete-staircase.jpg` | Finish Carpentry (no "Finished Concrete" card exists) | https://www.pexels.com/photo/modern-concrete-staircase-in-minimalist-setting-34378647/ | Kosart Studio |
-| `services/remodels-additions.jpg` | Remodels & Additions | https://www.pexels.com/photo/interior-of-a-building-during-renovations-4756490/ | Monica Silvestre |
+| `services/residential-framing.jpg` | Residential Framing | https://www.pexels.com/photo/new-house-construction-framed-with-wooden-skeleton-40711693/ | D Goug |
+| `services/commercial-framing.jpg` | Commercial Framing | https://www.pexels.com/photo/210695/ | Pixabay (Pexels contributor account) |
+| `services/finish-carpentry-staircase.jpg` | Finish Carpentry | https://www.pexels.com/photo/276656/ | Pixabay (Pexels contributor account) |
+| `services/remodels-additions.jpg` | Remodels & Additions | https://www.pexels.com/photo/8488031/ | Kindel Media |
 
 Used on the home "What We Do" cards and the matching sections on `services.html`.
 
@@ -168,6 +169,6 @@ Used on the home "What We Do" cards and the matching sections on `services.html`
   set `data-form-mode="service"` and `action="https://formspree.io/f/YOUR_FORM_ID"`.
 
 ## 5. After publishing changes
-CSS/JS links use cache-busting query strings (`style.css?v=4`, `main.js?v=4`,
-`site-config.js?v=4`). Bump the number (e.g. `?v=5`) after visual changes so
+CSS/JS links use cache-busting query strings (`style.css?v=5`, `main.js?v=5`,
+`site-config.js?v=5`). Bump the number (e.g. `?v=6`) after visual changes so
 returning visitors don't see stale styles.
