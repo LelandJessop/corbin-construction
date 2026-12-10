@@ -124,7 +124,7 @@ All images are local SVG illustrations in `assets/img/` — nothing is hotlinked
 | `project-built-ins.svg` | No longer used on any page (kept in the folder) |
 | `project-commercial-interior.svg` | No longer used on any page (kept in the folder) |
 | `project-remodel-addition.svg` | No longer used on any page (kept in the folder) |
-| `project-floor-system.svg` | Services ("Decks & Exterior Carpentry") |
+| `project-floor-system.svg` | No longer used on any page (kept in the folder) |
 | `favicon.svg` | Browser tab icon |
 
 Tip: keep the same file names and just overwrite the files with `.jpg`/`.webp`
@@ -154,10 +154,11 @@ Free-to-use real photos from Pexels (Pexels License), saved in `assets/img/servi
 
 | File | Card | Pexels photo page | Photographer |
 |---|---|---|---|
-| `services/residential-framing.jpg` | Residential Framing | https://www.pexels.com/photo/new-house-construction-framed-with-wooden-skeleton-40711693/ | D Goug |
+| `services/residential-framing.jpg` | Residential Framing | https://www.pexels.com/photo/13354350/ | Max O |
 | `services/commercial-framing.jpg` | Commercial Framing | https://www.pexels.com/photo/210695/ | Pixabay (Pexels contributor account) |
-| `services/finish-carpentry-staircase.jpg` | Finish Carpentry | https://www.pexels.com/photo/276656/ | Pixabay (Pexels contributor account) |
+| `services/finish-carpentry-staircase.jpg` | Finish Carpentry | https://www.pexels.com/photo/14906626/ | habiba farroukh |
 | `services/remodels-additions.jpg` | Remodels & Additions | https://www.pexels.com/photo/8488031/ | Kindel Media |
+| `services/decks-exterior-carpentry.jpg` | Decks & Exterior Carpentry (services.html only; no home card) | https://www.pexels.com/photo/29242092/ | Nilufar Jabrayilbayli |
 
 Used on the home "What We Do" cards and the matching sections on `services.html`.
 
@@ -169,6 +170,6 @@ Used on the home "What We Do" cards and the matching sections on `services.html`
   set `data-form-mode="service"` and `action="https://formspree.io/f/YOUR_FORM_ID"`.
 
 ## 5. After publishing changes
-CSS/JS links use cache-busting query strings (`style.css?v=5`, `main.js?v=5`,
-`site-config.js?v=5`). Bump the number (e.g. `?v=6`) after visual changes so
+CSS/JS links use cache-busting query strings (`style.css?v=6`, `main.js?v=6`,
+`site-config.js?v=6`). Bump the number (e.g. `?v=7`) after visual changes so
 returning visitors don't see stale styles.

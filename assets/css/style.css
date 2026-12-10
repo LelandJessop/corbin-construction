@@ -254,7 +254,10 @@ p { margin: 0 0 1.1em; }
   transition: background .4s;
 }
 .svc-card:hover img, .svc-card:focus-visible img { transform: scale(1.06); }
-.svc-card img[src*="residential-framing"] { object-position: 38% center; }
+.svc-card img[src*="residential-framing"] { object-position: 45% center; }
+.svc-detail-media img[src*="residential-framing"] { object-position: center 55%; }
+.svc-card img[src*="finish-carpentry-staircase"], .svc-detail-media img[src*="finish-carpentry-staircase"] { object-position: center 82%; }
+.svc-detail-media img[src*="decks-exterior-carpentry"] { object-position: center 100%; }
 .svc-card img[src*="remodels-additions"] { object-position: 70% center; }
 .svc-card-body {
   position: absolute; left: 0; right: 0; bottom: 0; z-index: 1;
