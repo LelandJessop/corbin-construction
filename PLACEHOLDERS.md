@@ -1,4 +1,4 @@
-# Corbin Construction — Placeholder Map
+# Corbine & Mike Associates — Placeholder Map
 
 This is a first-draft platform. Every placeholder is written in square brackets
 (`[ ... ]`) or is an obvious fake value (`(555) 555-0123`, `info@example.com`),
@@ -11,9 +11,9 @@ automatically (any element marked `data-site="..."`):
 
 | Config key      | Placeholder now     | What it is                          |
 |-----------------|---------------------|-------------------------------------|
-| `companyName`   | Corbin Construction | Full company name (footer, copy)    |
-| `wordmarkTop`   | CORBIN              | Text logo, top line                 |
-| `wordmarkSub`   | CONSTRUCTION        | Text logo, bottom line              |
+| `companyName`   | Corbine & Mike Associates | Full company name (footer, copy)    |
+| `wordmarkTop`   | CORBINE & MIKE     | Text logo, top line                 |
+| `wordmarkSub`   | ASSOCIATES          | Text logo, bottom line              |
 | `tagline`       | Carpentry & Framing | Reserved for future use             |
 | `phoneDisplay`  | (555) 555-0123      | Phone number shown on screen        |
 | `phoneTel`      | +15555550123        | Number used by tap-to-call links    |
@@ -138,6 +138,6 @@ photos (update the `src` extension in the HTML), or change the `src` paths.
   set `data-form-mode="service"` and `action="https://formspree.io/f/YOUR_FORM_ID"`.
 
 ## 5. After publishing changes
-CSS/JS links use cache-busting query strings (`style.css?v=1`, `main.js?v=1`,
-`site-config.js?v=1`). Bump the number (e.g. `?v=2`) after visual changes so
+CSS/JS links use cache-busting query strings (`style.css?v=2`, `main.js?v=2`,
+`site-config.js?v=2`). Bump the number (e.g. `?v=3`) after visual changes so
 returning visitors don't see stale styles.

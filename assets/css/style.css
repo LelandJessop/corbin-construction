@@ -1,5 +1,5 @@
 /* =====================================================================
-   CORBIN CONSTRUCTION — main stylesheet
+   CORBINE & MIKE ASSOCIATES — main stylesheet
    Palette: charcoal + warm wood / amber. Modeled on a clean, centered,
    photo-led contractor layout with a white sticky header.
    ===================================================================== */
@@ -75,8 +75,10 @@ p { margin: 0 0 1.1em; }
   font-size: 26px; font-weight: 800; letter-spacing: .06em; color: var(--charcoal);
 }
 .wordmark-sub {
-  font-size: 12px; font-weight: 600; letter-spacing: .34em; color: var(--amber-dark);
+  font-size: 12px; font-weight: 600; letter-spacing: .3em; color: var(--amber-dark);
   margin-top: 4px;
+  /* centered under the top line; negative margin cancels the trailing letter-space */
+  text-align: center; margin-right: -.3em;
 }
 .wordmark-rule { display: block; height: 2px; width: 100%; background: var(--amber); margin-top: 4px; }
 
@@ -510,7 +512,7 @@ p { margin: 0 0 1.1em; }
   .header-inner { width: min(100% - 32px, 1400px); gap: 10px; }
   .brand-mark { width: 38px; height: 38px; }
   .wordmark-top { font-size: 21px; }
-  .wordmark-sub { font-size: 10px; letter-spacing: .3em; }
+  .wordmark-sub { font-size: 10px; }
   .header-actions { gap: 8px; }
   .header-actions .btn { padding: 10px 14px; min-height: 42px; font-size: 13px; }
 

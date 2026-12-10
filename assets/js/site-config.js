@@ -1,5 +1,5 @@
 /* =====================================================================
-   CORBIN CONSTRUCTION — SITE-WIDE PLACEHOLDERS (edit here)
+   CORBINE & MIKE ASSOCIATES — SITE-WIDE PLACEHOLDERS (edit here)
    ---------------------------------------------------------------------
    Change a value below and it updates everywhere on every page.
    Any element with  data-site="key"  gets its TEXT replaced.
@@ -9,9 +9,9 @@
    (see PLACEHOLDERS.md for the full list of locations).
    ===================================================================== */
 window.SITE_CONFIG = {
-  companyName:   "Corbin Construction",   // used in titles, footer, copyright
-  wordmarkTop:   "CORBIN",                // text logo, top line
-  wordmarkSub:   "CONSTRUCTION",          // text logo, bottom line
+  companyName:   "Corbine & Mike Associates",   // used in titles, footer, copyright
+  wordmarkTop:   "CORBINE & MIKE",                // text logo, top line
+  wordmarkSub:   "ASSOCIATES",          // text logo, bottom line
   tagline:       "Carpentry & Framing",   // small line under the wordmark
   phoneDisplay:  "(555) 555-0123",        // shown on screen
   phoneTel:      "+15555550123",          // used for tap-to-call links

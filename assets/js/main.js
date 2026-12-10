@@ -1,4 +1,4 @@
-/* Corbin Construction — minimal site JS (no build step) */
+/* Corbine & Mike Associates — minimal site JS (no build step) */
 (function () {
   "use strict";
   var cfg = window.SITE_CONFIG || {};
