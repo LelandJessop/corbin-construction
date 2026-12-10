@@ -160,6 +160,8 @@ p { margin: 0 0 1.1em; }
   overflow: hidden; background: #4d5b68;
 }
 .hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+/* Anchor bottom-left so the photo's corner label stays in view when the hero crops. */
+.hero-bg { object-position: left bottom; }
 .hero::after {
   content: ""; position: absolute; inset: 0; z-index: -1;
   background: linear-gradient(180deg, rgba(20,24,28,.35) 0%, rgba(20,24,28,.18) 50%, rgba(20,24,28,.45) 100%);
@@ -486,6 +488,26 @@ p { margin: 0 0 1.1em; }
   .mobile-action-bar .mab-call { color: var(--charcoal); background: #fff; }
   .mobile-action-bar .mab-call svg { width: 17px; height: 17px; color: var(--amber-dark); }
   .mobile-action-bar .mab-bid { color: var(--charcoal); background: var(--amber); text-transform: uppercase; letter-spacing: .06em; }
+}
+
+/* --------------------- Custom Log Home photo gallery ---------------------
+   Static two-row layout: row 1 = two exteriors, row 2 = two interiors.
+   Each row is its own grid so the two photos share one height while keeping
+   their natural aspect ratios (no cropping, so the corner labels stay visible).
+   Row 1 columns are proportional to 4:3 (landscape) and 3:4 (portrait) = 16:9. */
+.loghome-gallery { display: grid; gap: 18px; }
+.loghome-head { text-align: center; margin-bottom: 10px; }
+.loghome-head h3 { font-size: clamp(22px, 2.2vw, 30px); font-weight: 600; margin: 0 0 4px; }
+.loghome-head p { margin: 0; color: var(--muted); font-size: 16px; }
+.photo-row { display: grid; gap: 18px; }
+.photo-row-exteriors { grid-template-columns: 16fr 9fr; }
+.photo-row-interiors { grid-template-columns: 1fr 1fr; }
+.photo-tile { margin: 0; overflow: hidden; background: #d8c7a8; }
+.photo-tile img { display: block; width: 100%; height: auto; }
+
+@media (max-width: 760px) {
+  .loghome-gallery, .photo-row { gap: 12px; }
+  .photo-row-exteriors, .photo-row-interiors { grid-template-columns: 1fr; }
 }
 
 /* --------------------------- Responsive ---------------------------- */

@@ -13,8 +13,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=2">
-  <script src="assets/js/site-config.js?v=2"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=3">
+  <script src="assets/js/site-config.js?v=3"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -89,8 +89,8 @@
   <main id="main">
     <!-- ======================= HERO ======================= -->
     <section class="hero" aria-labelledby="hero-title">
-      <!-- HERO IMAGE SLOT: replace assets/img/hero-framing.svg with a real jobsite photo -->
-      <img class="hero-bg" src="assets/img/hero-framing.svg" alt="" width="1920" height="1000" fetchpriority="high">
+      <!-- HERO IMAGE: real project photo (custom log home exterior) -->
+      <img class="hero-bg" src="assets/img/projects/log-home-exterior-clouds.jpg" alt="Custom log home with a wraparound porch and log columns under a dramatic cloudy sky" width="1600" height="1200" fetchpriority="high">
       <div class="hero-content">
         <h1 id="hero-title">Carpentry &amp; Framing Built to Last</h1>
         <p class="hero-sub">Residential and commercial framing, finish carpentry, remodels and additions for homeowners, general contractors, and commercial clients.</p>
@@ -99,7 +99,6 @@
           <a class="btn btn-outline" href="projects.html">View Projects</a>
         </div>
       </div>
-      <span class="hero-tag">Placeholder image</span>
     </section>
 
     <!-- ======================= TRUST STRIP ======================= -->
@@ -224,43 +223,28 @@
     <section class="section" aria-labelledby="projects-title">
       <div class="container">
         <h2 class="section-title" id="projects-title">Recent Projects</h2>
-        <div class="slider" data-slider>
-          <button class="slider-btn slider-prev" type="button" aria-label="Previous projects">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
-          </button>
-          <div class="slider-viewport">
-            <div class="slider-track">
-              <a class="slide" href="projects.html">
-                <div class="slide-media"><img src="assets/img/project-roof-trusses.svg" alt="Placeholder image for a roof framing project" loading="lazy" width="1200" height="800"></div>
-                <div class="slide-caption"><span class="tag">Residential Framing</span><h3>[Project Name] &middot; Roof Trusses</h3><p>[City, State] &middot; Placeholder</p></div>
-              </a>
-              <a class="slide" href="projects.html">
-                <div class="slide-media"><img src="assets/img/project-wall-sheathing.svg" alt="Placeholder image for a wall framing project" loading="lazy" width="1200" height="800"></div>
-                <div class="slide-caption"><span class="tag">Residential Framing</span><h3>[Project Name] &middot; Wall Framing &amp; Sheathing</h3><p>[City, State] &middot; Placeholder</p></div>
-              </a>
-              <a class="slide" href="projects.html">
-                <div class="slide-media"><img src="assets/img/project-built-ins.svg" alt="Placeholder image for a finish carpentry project" loading="lazy" width="1200" height="800"></div>
-                <div class="slide-caption"><span class="tag">Finish Carpentry</span><h3>[Project Name] &middot; Custom Built-Ins</h3><p>[City, State] &middot; Placeholder</p></div>
-              </a>
-              <a class="slide" href="projects.html">
-                <div class="slide-media"><img src="assets/img/project-commercial-interior.svg" alt="Placeholder image for a commercial framing project" loading="lazy" width="1200" height="800"></div>
-                <div class="slide-caption"><span class="tag">Commercial Framing</span><h3>[Project Name] &middot; Commercial Interior</h3><p>[City, State] &middot; Placeholder</p></div>
-              </a>
-              <a class="slide" href="projects.html">
-                <div class="slide-media"><img src="assets/img/project-remodel-addition.svg" alt="Placeholder image for a remodel project" loading="lazy" width="1200" height="800"></div>
-                <div class="slide-caption"><span class="tag">Remodels &amp; Additions</span><h3>[Project Name] &middot; Home Addition</h3><p>[City, State] &middot; Placeholder</p></div>
-              </a>
-              <a class="slide" href="projects.html">
-                <div class="slide-media"><img src="assets/img/project-floor-system.svg" alt="Placeholder image for a floor framing project" loading="lazy" width="1200" height="800"></div>
-                <div class="slide-caption"><span class="tag">Residential Framing</span><h3>[Project Name] &middot; Floor System</h3><p>[City, State] &middot; Placeholder</p></div>
-              </a>
-            </div>
+        <div class="loghome-gallery">
+          <div class="loghome-head">
+            <h3>Custom Log Home</h3>
+            <p>Log home framing, trusses &amp; finish carpentry</p>
           </div>
-          <button class="slider-btn slider-next" type="button" aria-label="Next projects">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
-          </button>
+          <div class="photo-row photo-row-exteriors">
+            <figure class="photo-tile">
+              <img src="assets/img/projects/log-home-exterior-clouds.jpg" alt="Exterior of a custom log home with a wraparound porch and log columns under a dramatic cloudy sky" loading="lazy" width="1600" height="1200">
+            </figure>
+            <figure class="photo-tile">
+              <img src="assets/img/projects/log-home-exterior-porch.jpg" alt="Exterior of a custom log home with a covered wraparound porch and log walls, seen from the side" loading="lazy" width="1200" height="1600">
+            </figure>
+          </div>
+          <div class="photo-row photo-row-interiors">
+            <figure class="photo-tile">
+              <img src="assets/img/projects/log-home-vaulted-ceiling.jpg" alt="Interior of a custom log home with a vaulted tongue-and-groove ceiling, log trusses, a ceiling fan, and three windows" loading="lazy" width="1200" height="1600">
+            </figure>
+            <figure class="photo-tile">
+              <img src="assets/img/projects/log-home-loft-railing.jpg" alt="Upstairs loft of a custom log home with a log railing, exposed beams, and clerestory windows" loading="lazy" width="1200" height="1600">
+            </figure>
+          </div>
         </div>
-        <div class="slider-meta" aria-hidden="true"><span data-slider-counter>1 / 4</span></div>
 
         <div class="counters reveal">
           <div class="counter"><span class="label">Projects</span><span class="value" data-site="projectsDone">[X]</span></div>
@@ -315,6 +299,6 @@
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
   </button>
 
-  <script src="assets/js/main.js?v=2" defer></script>
+  <script src="assets/js/main.js?v=3" defer></script>
 </body>
 </html>

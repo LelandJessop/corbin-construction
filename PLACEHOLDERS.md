@@ -102,33 +102,50 @@ automatically (any element marked `data-site="..."`):
 | `[Optional: crew size, specialties …]` | `about.html` |
 | `[Insured]` | `about.html` Credentials |
 | `[Mon–Fri, 7am–5pm]` (hours) | `contact.html` |
-| `[Project Name]`, `[City, State]`, `[Year]` captions | `index.html` slider, `projects.html` grid |
-| "Placeholder image" tag on hero | `index.html` hero, bottom-right (`.hero-tag`) |
+| `[Project Name]`, `[City, State]`, `[Year]` captions | Removed: the home and Projects galleries now show the real "Custom Log Home" project |
+| "Placeholder image" tag on hero | Removed: the hero now uses a real project photo |
 | `[Confirm whether this service should be listed.]` | `services.html` "Decks & Exterior Carpentry" |
-| `[Placeholder gallery …]` | `projects.html` intro |
+| `[Placeholder gallery …]` | Removed from the `projects.html` intro |
 
 ## 3. Placeholder images (replace with real photos)
 All images are local SVG illustrations in `assets/img/` — nothing is hotlinked.
 
 | File | Used on |
 |---|---|
-| `hero-framing.svg` | Home hero |
+| `projects/log-home-exterior-clouds.jpg` | **Real photo.** Home hero (anchored bottom-left so the photo's corner label stays visible), home + Projects galleries |
 | `banner-framing.svg` | Home parallax statement band |
 | `stats-bg.svg` | Home dark stats section background |
 | `service-residential-framing.svg` | Home "What We Do" card, Services |
 | `service-commercial-framing.svg` | Home "What We Do" card, Services |
 | `service-finish-carpentry.svg` | Home "What We Do" card, Services |
 | `service-remodels.svg` | Home "What We Do" card, Services |
-| `project-roof-trusses.svg` | Home slider, Projects |
-| `project-wall-sheathing.svg` | Home slider, Projects, About |
-| `project-built-ins.svg` | Home slider, Projects |
-| `project-commercial-interior.svg` | Home slider, Projects |
-| `project-remodel-addition.svg` | Home slider, Projects |
-| `project-floor-system.svg` | Home slider, Projects, Services |
+| `project-roof-trusses.svg` | No longer used on any page (kept in the folder) |
+| `project-wall-sheathing.svg` | No longer used on any page (kept in the folder) |
+| `project-built-ins.svg` | No longer used on any page (kept in the folder) |
+| `project-commercial-interior.svg` | No longer used on any page (kept in the folder) |
+| `project-remodel-addition.svg` | No longer used on any page (kept in the folder) |
+| `project-floor-system.svg` | Services ("Decks & Exterior Carpentry") |
 | `favicon.svg` | Browser tab icon |
 
 Tip: keep the same file names and just overwrite the files with `.jpg`/`.webp`
 photos (update the `src` extension in the HTML), or change the `src` paths.
+
+### Real project photos (added Dec 10, 2026)
+Owner-supplied photos of one custom log home build, saved in `assets/img/projects/`
+(resized to 1600px on the long edge, JPEG quality 80, otherwise unedited; the
+"AI generated content" labels in the bottom-left of the two exteriors are left visible).
+
+| File | Photo | Used on |
+|---|---|---|
+| `projects/log-home-exterior-clouds.jpg` | Exterior, landscape, dramatic clouds | Home hero; row 1 of the gallery (home + Projects) |
+| `projects/log-home-exterior-porch.jpg` | Exterior, portrait, wraparound porch | Row 1 of the gallery (home + Projects) |
+| `projects/log-home-vaulted-ceiling.jpg` | Interior, vaulted tongue-and-groove ceiling, log trusses | Row 2 of the gallery (home + Projects); About story image |
+| `projects/log-home-loft-railing.jpg` | Interior, upstairs loft with log railing | Row 2 of the gallery (home + Projects) |
+
+Gallery layout: a static two-row grid (`.loghome-gallery`) replaced the home project
+slider and the Projects page grid. Row 1 = the two exteriors side by side, row 2 = the
+two interiors side by side. Photos keep their natural proportions (no cropping).
+On mobile (≤760px) the photos stack in one column, exteriors first.
 
 ## 4. Bid request form (contact.html)
 - Default mode is **mailto**: submitting opens the visitor's email app with the
@@ -138,6 +155,6 @@ photos (update the `src` extension in the HTML), or change the `src` paths.
   set `data-form-mode="service"` and `action="https://formspree.io/f/YOUR_FORM_ID"`.
 
 ## 5. After publishing changes
-CSS/JS links use cache-busting query strings (`style.css?v=2`, `main.js?v=2`,
-`site-config.js?v=2`). Bump the number (e.g. `?v=3`) after visual changes so
+CSS/JS links use cache-busting query strings (`style.css?v=3`, `main.js?v=3`,
+`site-config.js?v=3`). Bump the number (e.g. `?v=4`) after visual changes so
 returning visitors don't see stale styles.
