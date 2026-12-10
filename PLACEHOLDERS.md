@@ -1,0 +1,143 @@
+# Corbin Construction — Placeholder Map
+
+This is a first-draft platform. Every placeholder is written in square brackets
+(`[ ... ]`) or is an obvious fake value (`(555) 555-0123`, `info@example.com`),
+so it's easy to find with a text search.
+
+## 1. Easiest way: edit ONE file
+
+Open **`assets/js/site-config.js`**. Every value in it is filled into every page
+automatically (any element marked `data-site="..."`):
+
+| Config key      | Placeholder now     | What it is                          |
+|-----------------|---------------------|-------------------------------------|
+| `companyName`   | Corbin Construction | Full company name (footer, copy)    |
+| `wordmarkTop`   | CORBIN              | Text logo, top line                 |
+| `wordmarkSub`   | CONSTRUCTION        | Text logo, bottom line              |
+| `tagline`       | Carpentry & Framing | Reserved for future use             |
+| `phoneDisplay`  | (555) 555-0123      | Phone number shown on screen        |
+| `phoneTel`      | +15555550123        | Number used by tap-to-call links    |
+| `email`         | info@example.com    | Email shown + bid-form mailto target|
+| `serviceArea`   | [Your City, State]  | Service area                        |
+| `license`       | [License #]         | License number                      |
+| `years`         | [X]                 | Years of experience                 |
+| `projectsDone`  | [X]                 | Projects completed                  |
+| `crewSize`      | [X]                 | Crew size                           |
+
+> **Why the HTML still has the placeholder text:** it's the fallback for
+> visitors with JavaScript turned off, and it's what search engines read in
+> the page source. After you finalize real values, do a find-and-replace in the
+> `.html` files too so the fallback matches. The tables below list every spot.
+
+## 2. Every location, page by page
+
+"Shared header/footer" = the same block repeated on all 5 pages
+(`index.html`, `services.html`, `projects.html`, `about.html`, `contact.html`).
+
+### Company name / text logo
+| Where | File(s) | How to find |
+|---|---|---|
+| Browser tab title | all 5 pages | `<title>` in `<head>` (search engines read this; update manually) |
+| Social preview title | all 5 pages | `<meta property="og:title">` (update manually) |
+| Header text logo | all 5 pages, shared header | `data-site="wordmarkTop"` / `data-site="wordmarkSub"` |
+| Slide-in mobile menu | no name shown | — |
+| Footer text logo | all 5 pages, shared footer | `data-site="wordmarkTop"` / `data-site="wordmarkSub"` |
+| Footer copyright | all 5 pages, shared footer | `data-site="companyName"` |
+| "Who We Are" paragraph | `index.html` | `data-site="companyName"` |
+| About story paragraph | `about.html` | `data-site="companyName"` |
+
+### Logo image
+- Header logo mark: inline SVG square with a roof-truss icon, right before the
+  wordmark. Search for **`LOGO SLOT`** in any page's header for the comment
+  showing how to swap in `<img src="assets/img/logo.png">`.
+- Favicon (browser tab icon): `assets/img/favicon.svg`.
+
+### Phone — (555) 555-0123
+| Where | File(s) |
+|---|---|
+| Header (desktop) | all 5 pages |
+| Mobile call/bid bar under the header | all 5 pages |
+| Slide-in mobile menu | all 5 pages |
+| Footer contact column | all 5 pages |
+| Contact info column + "Prefer to talk?" line + form success message | `contact.html` |
+| Tap-to-call links use `tel:+15555550123` (`data-site-href="tel"`) | same spots |
+
+### Email — info@example.com
+| Where | File(s) |
+|---|---|
+| Footer contact column | all 5 pages |
+| Contact info column | `contact.html` |
+| Plans/drawings hint under the form | `contact.html` |
+| Bid-form mailto target | read from `site-config.js` (`email`) |
+
+### Service area — [Your City, State]
+| Where | File(s) |
+|---|---|
+| Trust strip under hero ("Serving …") | `index.html` |
+| "Who We Are" paragraph | `index.html` |
+| Parallax statement band | `index.html` |
+| Footer contact column | all 5 pages |
+| Contact info column | `contact.html` |
+| About story paragraph | `about.html` |
+
+### License — [License #]
+| Where | File(s) |
+|---|---|
+| Trust strip ("License [License #]") | `index.html` |
+| Credentials counters | `about.html` |
+| Contact info column | `contact.html` |
+
+### Numbers — [X]
+| Where | File(s) |
+|---|---|
+| Trust strip "[X] Years of Experience" | `index.html` |
+| Dark stats section: "[X]+ Years…" and "[X]+ Projects Completed" | `index.html` |
+| Counters row: Projects / Years / Crew | `index.html` |
+| Credentials counters: Years | `about.html` |
+
+### Other placeholders
+| Placeholder | Where |
+|---|---|
+| `[Company story placeholder …]` | `index.html` (Who We Are), `about.html` (story) |
+| `[Optional: crew size, specialties …]` | `about.html` |
+| `[Insured]` | `about.html` Credentials |
+| `[Mon–Fri, 7am–5pm]` (hours) | `contact.html` |
+| `[Project Name]`, `[City, State]`, `[Year]` captions | `index.html` slider, `projects.html` grid |
+| "Placeholder image" tag on hero | `index.html` hero, bottom-right (`.hero-tag`) |
+| `[Confirm whether this service should be listed.]` | `services.html` "Decks & Exterior Carpentry" |
+| `[Placeholder gallery …]` | `projects.html` intro |
+
+## 3. Placeholder images (replace with real photos)
+All images are local SVG illustrations in `assets/img/` — nothing is hotlinked.
+
+| File | Used on |
+|---|---|
+| `hero-framing.svg` | Home hero |
+| `banner-framing.svg` | Home parallax statement band |
+| `stats-bg.svg` | Home dark stats section background |
+| `service-residential-framing.svg` | Home "What We Do" card, Services |
+| `service-commercial-framing.svg` | Home "What We Do" card, Services |
+| `service-finish-carpentry.svg` | Home "What We Do" card, Services |
+| `service-remodels.svg` | Home "What We Do" card, Services |
+| `project-roof-trusses.svg` | Home slider, Projects |
+| `project-wall-sheathing.svg` | Home slider, Projects, About |
+| `project-built-ins.svg` | Home slider, Projects |
+| `project-commercial-interior.svg` | Home slider, Projects |
+| `project-remodel-addition.svg` | Home slider, Projects |
+| `project-floor-system.svg` | Home slider, Projects, Services |
+| `favicon.svg` | Browser tab icon |
+
+Tip: keep the same file names and just overwrite the files with `.jpg`/`.webp`
+photos (update the `src` extension in the HTML), or change the `src` paths.
+
+## 4. Bid request form (contact.html)
+- Default mode is **mailto**: submitting opens the visitor's email app with the
+  request filled in, addressed to the `email` in `site-config.js`.
+- To connect a form service later (e.g. Formspree), follow the comment block
+  above `<form id="bid-form">` in `contact.html`:
+  set `data-form-mode="service"` and `action="https://formspree.io/f/YOUR_FORM_ID"`.
+
+## 5. After publishing changes
+CSS/JS links use cache-busting query strings (`style.css?v=1`, `main.js?v=1`,
+`site-config.js?v=1`). Bump the number (e.g. `?v=2`) after visual changes so
+returning visitors don't see stale styles.
