@@ -155,7 +155,7 @@ Free-to-use real photos from Pexels (Pexels License), saved in `assets/img/servi
 | File | Card | Pexels photo page | Photographer |
 |---|---|---|---|
 | `services/residential-framing.jpg` | Residential Framing | https://www.pexels.com/photo/40711693/ | D Goug |
-| `services/commercial-framing.jpg` | Commercial Framing | https://www.pexels.com/photo/210695/ | Pixabay (Pexels contributor account) |
+| `services/commercial-framing.jpg` | Commercial Framing | Wikimedia Commons: [25 Wood frame condominium construction in Canada - apartment building construction in Fernie, British Columbia](https://commons.wikimedia.org/wiki/File:25_Wood_frame_condominium_construction_in_Canada_-_apartment_building_construction_in_Fernie,_British_Columbia.jpg) (CC BY 3.0) | Marek Ślusarczyk (Tupungato) |
 | `services/finish-carpentry-staircase.jpg` | Finish Carpentry | https://www.pexels.com/photo/18179619/ | Raphael Loquellano |
 | `services/remodels-additions.jpg` | Remodels & Additions | https://www.pexels.com/photo/4642437/ | Brett Rogers |
 | `services/decks-exterior-carpentry.jpg` | Decks & Exterior Carpentry (services.html only; no home card) | https://www.pexels.com/photo/13871279/ | Matheus Bertelli |
@@ -170,6 +170,19 @@ joists, ducts, wood studs and carpenters) and Decks & Exterior Carpentry (was
 29242092; now a covered reddish wood deck with string lights at night). Resized to
 1200px wide, JPEG quality 80. Previous files are not kept in the repo.
 
+v=8 (Dec 11, 2026): replaced Commercial Framing (was Pexels 210695, a close-up of an
+apartment facade under construction) with a wider shot of a whole wood-framed
+condominium building under construction (exposed roof trusses, OSB walls, forested
+hillside behind). The original 210695 is itself a tight close-up, so zooming out or
+changing the crop could not reveal more of the building. Source is 3030x2020,
+resized to 1400px wide, JPEG quality 80. The photo is licensed CC BY 3.0, which
+requires credit, so a small credit line was added to the footer of `index.html`
+and `services.html` ("Commercial framing photo: Marek Ślusarczyk, CC BY 3.0").
+Display: on `services.html` the 16:10 slot keeps the full width of the photo. On the
+home "What We Do" card (portrait), the photo is shown whole (`object-fit: contain`)
+over a blurred copy of itself instead of being cropped to the middle. Note: the
+source photo's left edge cuts off the far-left end of the building slightly.
+
 ## 4. Bid request form (contact.html)
 - Default mode is **mailto**: submitting opens the visitor's email app with the
   request filled in, addressed to the `email` in `site-config.js`.
@@ -178,6 +191,6 @@ joists, ducts, wood studs and carpenters) and Decks & Exterior Carpentry (was
   set `data-form-mode="service"` and `action="https://formspree.io/f/YOUR_FORM_ID"`.
 
 ## 5. After publishing changes
-CSS/JS links use cache-busting query strings (`style.css?v=7`, `main.js?v=7`,
-`site-config.js?v=7`). Bump the number (e.g. `?v=7`) after visual changes so
+CSS/JS links use cache-busting query strings (`style.css?v=8`, `main.js?v=8`,
+`site-config.js?v=8`). Bump the number (e.g. `?v=7`) after visual changes so
 returning visitors don't see stale styles.

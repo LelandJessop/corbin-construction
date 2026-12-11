@@ -260,6 +260,21 @@ p { margin: 0 0 1.1em; }
 .svc-detail-media img[src*="finish-carpentry-staircase"] { object-position: center 45%; }
 .svc-detail-media img[src*="decks-exterior-carpentry"] { object-position: center 60%; }
 .svc-card img[src*="remodels-additions"] { object-position: 60% center; }
+/* Commercial Framing (v=8): show the whole wide building instead of a center crop.
+   Detail slot is 16:10, close to the photo's 3:2, so cover only trims sky/grass.
+   Home card is portrait, so the photo is shown whole (contain) over a blurred,
+   darkened copy of itself (--cf-img). */
+.svc-detail-media img[src*="commercial-framing"] { object-position: center 55%; }
+.svc-card:has(> img[src*="commercial-framing"]) { background-color: #1d2a1a; }
+.svc-card:has(> img[src*="commercial-framing"])::before {
+  content: ""; position: absolute; inset: -30px; z-index: 0;
+  background: var(--cf-img) center / cover no-repeat;
+  filter: blur(16px) brightness(.7);
+}
+.svc-card img[src*="commercial-framing"] {
+  object-fit: contain; object-position: center 12%;
+  z-index: 0;
+}
 .svc-card-body {
   position: absolute; left: 0; right: 0; bottom: 0; z-index: 1;
   padding: 26px 22px 34px; text-align: center;
@@ -592,3 +607,7 @@ p { margin: 0 0 1.1em; }
 
 /* Keep anchored sections clear of the sticky header */
 html { scroll-padding-top: calc(var(--header-h) + 60px); }
+
+/* Photo credit required by the CC BY 3.0 license of the Commercial Framing photo (v=8) */
+.photo-credit { display: block; margin-top: 6px; font-size: 12px; opacity: .75; }
+.photo-credit a { color: inherit; text-decoration: underline; }
