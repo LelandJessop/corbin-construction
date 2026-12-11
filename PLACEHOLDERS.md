@@ -154,13 +154,21 @@ Free-to-use real photos from Pexels (Pexels License), saved in `assets/img/servi
 
 | File | Card | Pexels photo page | Photographer |
 |---|---|---|---|
-| `services/residential-framing.jpg` | Residential Framing | https://www.pexels.com/photo/13354350/ | Max O |
+| `services/residential-framing.jpg` | Residential Framing | https://www.pexels.com/photo/40711693/ | D Goug |
 | `services/commercial-framing.jpg` | Commercial Framing | https://www.pexels.com/photo/210695/ | Pixabay (Pexels contributor account) |
-| `services/finish-carpentry-staircase.jpg` | Finish Carpentry | https://www.pexels.com/photo/14906626/ | habiba farroukh |
-| `services/remodels-additions.jpg` | Remodels & Additions | https://www.pexels.com/photo/8488031/ | Kindel Media |
-| `services/decks-exterior-carpentry.jpg` | Decks & Exterior Carpentry (services.html only; no home card) | https://www.pexels.com/photo/29242092/ | Nilufar Jabrayilbayli |
+| `services/finish-carpentry-staircase.jpg` | Finish Carpentry | https://www.pexels.com/photo/18179619/ | Raphael Loquellano |
+| `services/remodels-additions.jpg` | Remodels & Additions | https://www.pexels.com/photo/4642437/ | Brett Rogers |
+| `services/decks-exterior-carpentry.jpg` | Decks & Exterior Carpentry (services.html only; no home card) | https://www.pexels.com/photo/13871279/ | Matheus Bertelli |
 
 Used on the home "What We Do" cards and the matching sections on `services.html`.
+
+v=7 (Dec 11, 2026): replaced Residential Framing (was 13354350, a log home; now a
+stick-framed two-story house with exposed roof trusses), Finish Carpentry (was
+14906626; now an ornate dark-stained staircase with turned balusters and carved
+newels), Remodels & Additions (was 8488031; now an interior with open ceiling
+joists, ducts, wood studs and carpenters) and Decks & Exterior Carpentry (was
+29242092; now a covered reddish wood deck with string lights at night). Resized to
+1200px wide, JPEG quality 80. Previous files are not kept in the repo.
 
 ## 4. Bid request form (contact.html)
 - Default mode is **mailto**: submitting opens the visitor's email app with the
@@ -170,6 +178,6 @@ Used on the home "What We Do" cards and the matching sections on `services.html`
   set `data-form-mode="service"` and `action="https://formspree.io/f/YOUR_FORM_ID"`.
 
 ## 5. After publishing changes
-CSS/JS links use cache-busting query strings (`style.css?v=6`, `main.js?v=6`,
-`site-config.js?v=6`). Bump the number (e.g. `?v=7`) after visual changes so
+CSS/JS links use cache-busting query strings (`style.css?v=7`, `main.js?v=7`,
+`site-config.js?v=7`). Bump the number (e.g. `?v=7`) after visual changes so
 returning visitors don't see stale styles.
