@@ -13,8 +13,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=8">
-  <script src="assets/js/site-config.js?v=8"></script>
+  <link rel="stylesheet" href="assets/vendor/leaflet.css?v=9">
+  <link rel="stylesheet" href="assets/css/style.css?v=9">
+  <script src="assets/js/site-config.js?v=9"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -103,10 +104,10 @@
           </div>
           <div class="photo-row photo-row-exteriors">
             <figure class="photo-tile">
-              <img src="assets/img/projects/log-home-exterior-clouds.jpg?v=8" alt="Exterior of a custom log home with a wraparound porch and log columns under a dramatic cloudy sky" loading="lazy" width="1600" height="1032">
+              <img src="assets/img/projects/log-home-exterior-clouds.jpg?v=9" alt="Exterior of a custom log home with a wraparound porch and log columns under a dramatic cloudy sky" loading="lazy" width="1600" height="1032">
             </figure>
             <figure class="photo-tile">
-              <img src="assets/img/projects/log-home-exterior-porch.jpg?v=8" alt="Exterior of a custom log home with a covered porch, log walls, and a metal roof with gabled dormers" loading="lazy" width="1536" height="1285">
+              <img src="assets/img/projects/log-home-exterior-porch.jpg?v=9" alt="Exterior of a custom log home with a covered porch, log walls, and a metal roof with gabled dormers" loading="lazy" width="1536" height="1285">
             </figure>
           </div>
           <div class="photo-row photo-row-interiors">
@@ -118,6 +119,20 @@
             </figure>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- ======================= MAP: Montana + Idaho (v=9) ======================= -->
+    <section class="section projects-map-section" aria-labelledby="map-title">
+      <div class="container">
+        <h2 class="section-title" id="map-title">Where We&rsquo;ve Built</h2>
+        <p class="projects-map-intro">Framing and carpentry projects across Montana and Idaho. Select a pin to see the type of work.</p>
+        <div class="projects-map-frame reveal">
+          <div id="projects-map" class="projects-map" role="region" aria-label="Map of Montana and Idaho with sample project locations"></div>
+          <div class="pm-hint" id="projects-map-hint" aria-hidden="true">Use two fingers to move the map</div>
+        </div>
+        <ul class="projects-map-legend" id="projects-map-legend" aria-label="Project types"></ul>
+        <p class="projects-map-note">Sample project locations shown for illustration.</p>
       </div>
     </section>
   </main>
@@ -163,6 +178,8 @@
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
   </button>
 
-  <script src="assets/js/main.js?v=8" defer></script>
+  <script src="assets/vendor/leaflet.js?v=9" defer></script>
+  <script src="assets/js/projects-map.js?v=9" defer></script>
+  <script src="assets/js/main.js?v=9" defer></script>
 </body>
 </html>

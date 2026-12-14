@@ -191,6 +191,26 @@ source photo's left edge cuts off the far-left end of the building slightly.
   set `data-form-mode="service"` and `action="https://formspree.io/f/YOUR_FORM_ID"`.
 
 ## 5. After publishing changes
-CSS/JS links use cache-busting query strings (`style.css?v=8`, `main.js?v=8`,
-`site-config.js?v=8`). Bump the number (e.g. `?v=7`) after visual changes so
+CSS/JS links use cache-busting query strings `style.css?v=9`, `main.js?v=9`,
+`site-config.js?v=9`). Bump the number (e.g. `?v=7`) after visual changes so
 returning visitors don't see stale styles.
+
+## 6. Projects page map, "Where We've Built" (v=9)
+- One interactive map showing Montana and Idaho together, side by side in a single frame,
+  on `projects.html` below the project photo gallery.
+- **SAMPLE DATA:** the 15 pins in `assets/data/projects-map.json` are made-up sample
+  locations placed in real towns for the presentation. They are **not real projects**.
+  Popups say "Sample project" and the note under the map says
+  "Sample project locations shown for illustration." To use real projects, edit that
+  file: each entry has `town`, `state`, `lat`, `lng` and `service` (one of the keys in
+  `services`). The optional `displayOffsetPx: [x, y]` moves a pin by pixels so nearby
+  pins don't overlap, and draws a thin leader line back to the real spot. When real data
+  is in, set `"sample": false` to hide the "Sample project" label, and remove or reword
+  the note in `projects.html`. A Google Sheet can be used as the source later.
+- State outlines: `assets/data/mt-id-states.geojson`, Montana and Idaho only, taken from
+  the public-domain US states GeoJSON (PublicaMundi/MappingAPI). It is saved in the repo,
+  so the page does not fetch boundaries from another site at runtime.
+- Library: Leaflet 1.9.4 (BSD-2-Clause), stored locally in `assets/vendor/`
+  (see `assets/vendor/LEAFLET-LICENSE.txt`).
+- Basemap tiles: Esri "World Light Gray Canvas" (attribution shown on the map). No API key.
+- Code: `assets/js/projects-map.js`. Styles are at the end of `assets/css/style.css`.

@@ -611,3 +611,107 @@ html { scroll-padding-top: calc(var(--header-h) + 60px); }
 /* Photo credit required by the CC BY 3.0 license of the Commercial Framing photo (v=8) */
 .photo-credit { display: block; margin-top: 6px; font-size: 12px; opacity: .75; }
 .photo-credit a { color: inherit; text-decoration: underline; }
+
+/* =====================================================================
+   Projects page map: Montana + Idaho in one frame (v=9)
+   ===================================================================== */
+.projects-map-section { padding-top: clamp(24px, 3vw, 40px); background: var(--white); }
+.projects-map-intro {
+  max-width: 640px; margin: -12px auto clamp(26px, 3vw, 40px);
+  text-align: center; color: var(--muted); font-size: clamp(16px, 1.3vw, 18px);
+}
+.projects-map-frame {
+  position: relative;
+  border: 1px solid var(--border);
+  background: #f4f0e9;
+  box-shadow: 0 18px 40px -28px rgba(31, 34, 38, .35);
+}
+.projects-map {
+  width: 100%;
+  aspect-ratio: 16 / 9.4;
+  background: #f4f0e9;
+  font-family: var(--font);
+  z-index: 0;
+}
+.projects-map .leaflet-control-zoom a {
+  color: var(--charcoal); border-color: var(--border); font-family: var(--font);
+}
+.projects-map .leaflet-control-attribution { font-family: var(--font); font-size: 10px; }
+.projects-map .leaflet-container, .projects-map.leaflet-container { font-family: var(--font); }
+
+/* State labels */
+.pm-state-label { pointer-events: none; }
+.pm-state-label span {
+  position: absolute; left: 0; top: 0; transform: translate(-50%, -50%);
+  font-family: var(--font); font-weight: 700; letter-spacing: .28em;
+  font-size: clamp(20px, 2.6vw, 36px); color: rgba(31, 34, 38, .16);
+  white-space: nowrap; user-select: none;
+}
+
+/* Pins */
+.pm-pin { background: none; border: 0; }
+.pm-pin-dot {
+  position: absolute; left: 3px; top: 4px;
+  width: 20px; height: 20px; border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  background: var(--pin, var(--amber));
+  border: 2.5px solid #fff;
+  box-shadow: 0 3px 8px rgba(31, 34, 38, .35);
+  transition: transform .2s var(--ease);
+}
+.pm-pin-dot::after {
+  content: ""; position: absolute; left: 50%; top: 50%;
+  width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%;
+  background: #fff;
+}
+.pm-pin:hover .pm-pin-dot { transform: rotate(-45deg) scale(1.15); }
+
+/* Popup */
+.projects-map .leaflet-popup-content-wrapper {
+  border-radius: 2px; box-shadow: 0 10px 28px -12px rgba(31, 34, 38, .45);
+  border-top: 3px solid var(--amber);
+}
+.projects-map .leaflet-popup-content { margin: 12px 16px; font-family: var(--font); }
+.pm-pop { display: flex; flex-direction: column; gap: 3px; min-width: 150px; }
+.pm-pop-type {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
+}
+.pm-pop-type i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+.pm-pop-town { font-size: 17px; font-weight: 700; color: var(--charcoal); }
+.pm-pop-sample { font-size: 11px; color: var(--muted); font-style: italic; }
+
+/* Legend */
+.projects-map-legend {
+  list-style: none; margin: 18px 0 0; padding: 0;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 26px;
+  font-size: 14px; color: var(--text);
+}
+.projects-map-legend li { display: inline-flex; align-items: center; gap: 8px; }
+.projects-map-legend i { width: 12px; height: 12px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px rgba(31,34,38,.18); }
+.projects-map-note { margin: 12px 0 0; text-align: center; font-size: 12px; color: var(--muted); font-style: italic; }
+
+/* Touch hint */
+.pm-hint {
+  position: absolute; inset: 0; z-index: 500; pointer-events: none;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(31, 34, 38, .45); color: #fff; font-weight: 600; font-size: 15px;
+  opacity: 0; transition: opacity .2s;
+}
+.pm-hint.is-on { opacity: 1; }
+.pm-error { padding: 40px; text-align: center; color: var(--muted); }
+
+@media (max-width: 760px) {
+  .projects-map { aspect-ratio: 1 / 1; }
+  .pm-pin-dot { left: 5px; top: 8px; width: 16px; height: 16px; border-width: 2px; }
+  .pm-pin-dot::after { width: 5px; height: 5px; margin: -2.5px 0 0 -2.5px; }
+  .projects-map .leaflet-control-attribution { font-size: 9px; padding: 0 4px; }
+  .pm-state-label span { font-size: 18px; }
+  .projects-map-legend { gap: 8px 16px; font-size: 13px; }
+}
+/* Leader line from a nudged pin back to its real town location */
+.pm-pin-leader {
+  position: absolute; left: 13px; top: 15px; height: 1.5px; margin-top: -0.75px;
+  transform-origin: 0 50%;
+  background: rgba(31, 34, 38, .45);
+}

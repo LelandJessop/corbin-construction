@@ -1,0 +1,141 @@
+{
+  "note": "SAMPLE DATA for presentation only. Pins are placed at real town locations, but the project types are examples, not records of actual jobs. Edit this file to change the pins.",
+  "sample": true,
+  "services": {
+    "residential-framing": {
+      "label": "Residential Framing",
+      "color": "#d9973f"
+    },
+    "commercial-framing": {
+      "label": "Commercial Framing",
+      "color": "#1f2226"
+    },
+    "finish-carpentry": {
+      "label": "Finish Carpentry",
+      "color": "#8a5a2b"
+    },
+    "remodels-additions": {
+      "label": "Remodels & Additions",
+      "color": "#5f7a6a"
+    },
+    "decks-exterior-carpentry": {
+      "label": "Decks & Exterior Carpentry",
+      "color": "#b5523a"
+    }
+  },
+  "projects": [
+    {
+      "town": "Victor",
+      "state": "MT",
+      "lat": 46.4166,
+      "lng": -114.1487,
+      "service": "residential-framing"
+    },
+    {
+      "town": "Missoula",
+      "state": "MT",
+      "lat": 46.8721,
+      "lng": -113.994,
+      "service": "remodels-additions"
+    },
+    {
+      "town": "Hamilton",
+      "state": "MT",
+      "lat": 46.2469,
+      "lng": -114.1601,
+      "service": "finish-carpentry",
+      "displayOffsetPx": [
+        0,
+        14
+      ]
+    },
+    {
+      "town": "Kalispell",
+      "state": "MT",
+      "lat": 48.192,
+      "lng": -114.3168,
+      "service": "residential-framing"
+    },
+    {
+      "town": "Whitefish",
+      "state": "MT",
+      "lat": 48.4108,
+      "lng": -114.3526,
+      "service": "decks-exterior-carpentry",
+      "displayOffsetPx": [
+        26,
+        0
+      ]
+    },
+    {
+      "town": "Helena",
+      "state": "MT",
+      "lat": 46.5891,
+      "lng": -112.0391,
+      "service": "commercial-framing"
+    },
+    {
+      "town": "Bozeman",
+      "state": "MT",
+      "lat": 45.677,
+      "lng": -111.0429,
+      "service": "residential-framing"
+    },
+    {
+      "town": "Billings",
+      "state": "MT",
+      "lat": 45.7833,
+      "lng": -108.5007,
+      "service": "commercial-framing"
+    },
+    {
+      "town": "Sandpoint",
+      "state": "ID",
+      "lat": 48.2766,
+      "lng": -116.5535,
+      "service": "decks-exterior-carpentry"
+    },
+    {
+      "town": "Coeur d'Alene",
+      "state": "ID",
+      "lat": 47.6777,
+      "lng": -116.7805,
+      "service": "finish-carpentry"
+    },
+    {
+      "town": "McCall",
+      "state": "ID",
+      "lat": 44.911,
+      "lng": -116.0987,
+      "service": "residential-framing"
+    },
+    {
+      "town": "Boise",
+      "state": "ID",
+      "lat": 43.615,
+      "lng": -116.2023,
+      "service": "commercial-framing"
+    },
+    {
+      "town": "Sun Valley",
+      "state": "ID",
+      "lat": 43.6971,
+      "lng": -114.3517,
+      "service": "finish-carpentry"
+    },
+    {
+      "town": "Twin Falls",
+      "state": "ID",
+      "lat": 42.563,
+      "lng": -114.4609,
+      "service": "remodels-additions"
+    },
+    {
+      "town": "Idaho Falls",
+      "state": "ID",
+      "lat": 43.4917,
+      "lng": -112.0339,
+      "service": "residential-framing"
+    }
+  ]
+}
